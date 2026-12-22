@@ -6,7 +6,7 @@
     "brand:sync": "node scripts/sync-brand-assets.mjs",
     "predev": "pnpm brand:sync",
     "dev": "next dev",
-    "prebuild": "pnpm brand:sync",
+    "prebuild": "pnpm --filter @longer/ds build && pnpm brand:sync",
     "build": "next build",
     "start": "next start",
     "typecheck": "tsc --noEmit -p tsconfig.typecheck.json"
@@ -18,9 +18,12 @@
     "react-dom": "19.2.6"
   },
   "devDependencies": {
-    "@types/node": "latest",
+    "@types/node": "^26.0.0",
     "@types/react": "latest",
     "@types/react-dom": "latest",
     "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": "^26.15.1"
   }
 }

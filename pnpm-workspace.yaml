@@ -1,3 +1,5 @@
 packages:
   - design-system
   - store
+allowBuilds:
+  sharp: true
